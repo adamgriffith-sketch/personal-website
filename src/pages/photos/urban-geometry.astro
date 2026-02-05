@@ -1,0 +1,16 @@
+---
+import PhotoPost from '../../layouts/PhotoPost.astro';
+
+const images = [
+  {
+    src: "/images/photos/urban-geometry-1.jpg",
+    caption: "Downtown reflections"
+  }
+];
+---
+
+<PhotoPost
+  title="Urban Geometry"
+  date={new Date("2025-01-12")}
+  images={images}
+/>

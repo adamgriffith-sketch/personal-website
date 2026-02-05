@@ -1,0 +1,75 @@
+---
+import Post from '../../layouts/Post.astro';
+---
+
+<Post
+  title="Contract Drafting in the Age of AI"
+  date={new Date("2025-01-15")}
+  description="How large language models are changing the way attorneys approach contract drafting."
+  tags={["AI", "contracts", "legal tech"]}
+>
+  <p>
+    The emergence of large language models has prompted a fundamental reassessment of how
+    transactional attorneys approach their work. While the legal profession has historically
+    been slow to adopt new technologies, the capabilities demonstrated by modern AI systems
+    demand attention.
+  </p>
+
+  <h2>The Current State of AI-Assisted Drafting</h2>
+
+  <p>
+    Today's AI tools can generate first drafts of common contract provisions with remarkable
+    accuracy. More importantly, they can analyze existing agreements and identify potential
+    issues that might otherwise require hours of attorney review.
+  </p>
+
+  <blockquote>
+    The question is no longer whether AI will transform legal practice, but how attorneys
+    will adapt their workflows to leverage these tools effectively.
+  </blockquote>
+
+  <p>
+    Consider a typical M&amp;A transaction. The due diligence process traditionally involves
+    junior associates reviewing hundreds of contracts, flagging key provisions, and summarizing
+    findings for senior attorneys. AI can now perform much of this work in a fraction of the time.
+  </p>
+
+  <h2>Practical Considerations</h2>
+
+  <p>
+    That said, AI-generated contract language requires careful review. These systems can
+    produce plausible-sounding provisions that contain subtle errors or fail to account for
+    jurisdiction-specific requirements. The attorney's role shifts from drafter to reviewer
+    and editor.
+  </p>
+
+  <p>
+    Here's an example of how you might structure a prompt for generating an indemnification
+    clause:
+  </p>
+
+  <pre><code>Draft an indemnification provision for a software license agreement where:
+- Licensor indemnifies for IP infringement claims
+- Licensee indemnifies for misuse of the software
+- Include standard procedural requirements
+- Apply Delaware law</code></pre>
+
+  <p>
+    The output will typically be competent but generic. The attorney must then refine the
+    language to address the specific risk allocation negotiated between the parties.
+  </p>
+
+  <h2>Looking Forward</h2>
+
+  <p>
+    As these tools continue to improve, the attorneys who thrive will be those who learn to
+    work alongside AI rather than resist it. The core skills of legal analysis, negotiation,
+    and client counseling remain essential—but the mechanics of document production are
+    changing rapidly.
+  </p>
+
+  <p>
+    I'll continue exploring this topic in future posts, including practical guides to
+    integrating AI tools into your practice.
+  </p>
+</Post>

@@ -1,0 +1,49 @@
+---
+import Base from '../../layouts/Base.astro';
+
+// Placeholder posts - in production these would come from content collections
+const posts = [
+  {
+    title: "Contract Drafting in the Age of AI",
+    slug: "contract-drafting-ai",
+    date: new Date("2025-01-15"),
+    description: "How large language models are changing the way attorneys approach contract drafting, and what that means for the practice of transactional law."
+  },
+  {
+    title: "Navigating Data Privacy in M&A Due Diligence",
+    slug: "data-privacy-ma-due-diligence",
+    date: new Date("2025-01-08"),
+    description: "A practical framework for assessing data privacy compliance during the acquisition of technology companies."
+  },
+  {
+    title: "The Future of Legal Research",
+    slug: "future-legal-research",
+    date: new Date("2024-12-20"),
+    description: "Examining how AI-powered research tools are reshaping the way lawyers find and analyze case law."
+  }
+];
+
+function formatDate(date: Date): string {
+  return date.toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric'
+  });
+}
+---
+
+<Base title="Legal Writing" description="Writing about law, technology, and corporate practice.">
+  <div class="blog-index">
+    <h1>Legal &amp; Tech</h1>
+
+    <ul class="post-list">
+      {posts.map(post => (
+        <li class="post-item">
+          <h2><a href={`/legal/${post.slug}/`}>{post.title}</a></h2>
+          <div class="post-meta">{formatDate(post.date)}</div>
+          <p class="post-excerpt">{post.description}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Base>

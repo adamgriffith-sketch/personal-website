@@ -1,0 +1,27 @@
+---
+import PhotoPost from '../../layouts/PhotoPost.astro';
+
+const images = [
+  {
+    src: "/images/photos/winter-light-1.jpg",
+    caption: "First light through the frost"
+  },
+  {
+    src: "/images/photos/winter-light-2.jpg",
+    caption: "Shadows on snow"
+  },
+  {
+    src: "/images/photos/winter-light-3.jpg"
+  },
+  {
+    src: "/images/photos/winter-light-4.jpg",
+    caption: "Late afternoon"
+  }
+];
+---
+
+<PhotoPost
+  title="Winter Light"
+  date={new Date("2025-01-20")}
+  images={images}
+/>
